@@ -9,7 +9,7 @@
     "otpilot": "bin/otpilot.js"
   },
   "dependencies": {
-    "clipboardy": "^4.0.0",
+    "clipboardy": "^5.0.0",
     "commander": "^12.0.0",
     "speakeasy": "^2.0.0",
     "synchronized-promise": "^0.3.1",
